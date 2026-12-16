@@ -25,13 +25,6 @@ examples/vulnerable/Dockerfile
   --  MEDIUM  No USER instruction: container runs as root
 ```
 
-## Roadmap
-
-- [ ] **v0.1** — Dockerfile parser, 5 rules, text output, tests
-- [ ] **v0.3** — 10 rules, severity levels, JSON output
-- [ ] **v0.5** — PipeGuard in its own Docker image, CI pipeline, SARIF output
-- [ ] **v1.0** — GitHub Actions rules, reusable GitHub Action, findings in the GitHub Security tab
-
 ## Status
 
-Design phase. Rules and threat research: [`docs/rules.md`](docs/rules.md)
+Design phase.
